@@ -7,7 +7,7 @@
 left to right direction
 
 :Utilisateur: as U
-:BénéActivitee: as B
+:Bénévole: as B
 :Ancien: as A
 
 A -left-|> B
@@ -23,8 +23,9 @@ U ..> Inscrire
 Inscrire <.left. Amis : <<extend>>
 @enduml
 ```
+![Diagramme de cas d'utilisation Quentin.png](asset/Diagramme%20de%20cas%20d%27utilisation%20Quentin.png)
 
-## Diagramme d'activités
+## Diagramme de sequence
 
 ```plantuml
 @startuml
@@ -93,3 +94,4 @@ deactivate Interface
 Écran --> Utilisateur: affichage réservation en attente
 @enduml
 ```
+![Diagramme de sequence Quentin.png](asset/Diagramme%20de%20sequence%20Quentin.png)

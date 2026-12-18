@@ -1,6 +1,7 @@
 # Cré'Acteurs
 
-Cré'Acteurs est un projet fictif réalisé dans le cadre de la mise en pratique de la méthode Scrum, à partir d’un contexte associatif réaliste.
+Cré'Acteurs est un projet fictif réalisé dans le cadre de la mise en pratique de la
+méthode Scrum, à partir d’un contexte associatif réaliste.
 
 L’application imaginée vise à faciliter la gestion des activités d’une association, des inscriptions et des demandes de réservation. Elle prévoit également la gestion des missions, des salles et du matériel, avec des fonctionnalités adaptées aux différents rôles.
 
@@ -73,9 +74,61 @@ A --> SUPPRESSION
 A --> ADMINISTRATION
 @enduml
 ```
+![Diagramme de cas d'utilisation.png](conception/asset/Diagramme%20de%20cas%20d%27utilisation.png)
+
+## Diagramme d'architecture
+```plantuml
+@startuml
+left to right direction
+
+actor "Client" as Client
+
+Component Cre'Acteur {
+[Frontend] AS FRONT
+
+}
+
+Component Backend {
+[Service Utilisateur] as USER
+[Service Activite] as ACTIVITE
+[Service Réservation] as RESERVATION
+[Service Administration] as ADMIN
+}
+
+node "Bases de données"{
+database "Base de données" as BDD
+}
+
+
+Client ..> FRONT : Requête HTTP
+
+FRONT --> USER : Inscription/Connexion
+FRONT --> ACTIVITE : Consulter les activités, voir les détails, s'y inscrire
+FRONT --> RESERVATION : Réserver un espace, du matériel
+FRONT --> ADMIN : Administration des espaces, du matériel, gestion des rôles
+
+
+USER --> BDD
+ACTIVITE --> BDD
+RESERVATION --> BDD
+ADMIN --> BDD
+
+
+@enduml
+```
+![Diagramme d'architecture.png](conception/asset/Diagramme%20d%27architecture.png)
+
+## MCD et MLD
+
+### MCD
+![MCD.png](conception/asset/MCD.png)
+
+### MLD
+![MLD.png](conception/asset/MLD.png)
 
 ## Documents de conception
 
 Les documents détaillés sont regroupés dans le dossier `conception/`. Le README en est le point d'entrée.
 
 - [Diagrammes de Quentin](conception/diagrammes_Quentin.md)
+
