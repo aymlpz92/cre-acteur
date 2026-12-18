@@ -132,3 +132,47 @@ Les documents détaillés sont regroupés dans le dossier `conception/`. Le READ
 
 - [Diagrammes de Quentin](conception/diagrammes_Quentin.md)
 
+
+## Diagramme d'architecture
+
+![img.png](img.png)
+```plantuml
+@startuml
+left to right direction
+
+actor "Client" as Client
+
+Component Cre'Acteur {
+	[Frontend] AS FRONT
+        
+}
+
+Component Backend {
+    [Service Utilisateur] as USER
+    [Service Activite] as ACTIVITE
+    [Service Réservation] as RESERVATION
+    [Service Administration] as ADMIN
+}
+
+node "Bases de données"{
+	database "Base de données" as BDD
+}
+
+
+Client ..> FRONT : Requête HTTP
+
+FRONT --> USER : Inscription/Connexion
+FRONT --> ACTIVITE : Consulter les activités, voir les détails, s'y inscrire
+FRONT --> RESERVATION : Réserver un espace, du matériel
+FRONT --> ADMIN : Administration des espaces, du matériel, gestion des rôles
+
+
+USER --> BDD 
+ACTIVITE --> BDD 
+RESERVATION --> BDD 
+ADMIN --> BDD 
+
+
+@enduml
+```
+
