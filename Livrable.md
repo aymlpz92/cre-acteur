@@ -9,5 +9,5 @@
 - [X] Livrable 7 : Architecture logicielle
 - [x] Livrable 8 : Base de données
 - [X] Livrable 9 : User Stories individuelles
-- [ ] Livrable 10 : UML détaillés individuels
-- [ ] Livrable 11 : Diagrammes de séquence individuels
+- [X] Livrable 10 : UML détaillés individuels
+- [X] Livrable 11 : Diagrammes de séquence individuels
