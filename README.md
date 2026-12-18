@@ -22,6 +22,58 @@ Les principales fonctionnalités prévues sont :
 
 ## Diagramme de cas d'utilisation
 
+```plantuml
+@startuml
+left to right direction
+:Visiteur: as V
+:Utilisateur: as U
+:Bénévole: as B
+:Ancien: as A
+
+A -left-|> B
+B -left-|> U
+U -left-|> V
+
+rectangle Cre'Acteur {
+    usecase "Consulter la liste d'activités" as CONSULTATION
+    usecase "Consulter les détails d'une activité" as DETAILS
+    usecase "S'inscrire à une activité" as INSCRIPTION
+    usecase "Réserver un espace" as RESERVATION
+    usecase "Créer un compte" as CREATION_COMPTE
+    usecase "Se connecter" as CONNEXION
+    usecase "Ajouter un utilisateur en Bénevole" as BENEVOLE
+    usecase "Ajouter un Bénévole en Ancien" as ANCIEN
+    usecase "Supprimer le rôle d'une personne" as SUPPRESSION
+    usecase "Créer une activité" as CREATION_ACTIVITE
+    usecase "Créer un compte invité" as INVITE
+    usecase "Créer une mission" as CREATION_MISSION
+    usecase "Administrer les espaces et le matériel" as ADMINISTRATION
+    usecase "Créer une demande" as DEMANDE
+    usecase "Gérer les demandes de matériel" as GESTION_DEMANDES
+}
+
+V --> CONSULTATION
+V --> DETAILS
+V --> CREATION_COMPTE
+
+U --> INSCRIPTION
+U --> RESERVATION
+U --> CONNEXION
+U --> DEMANDE
+
+B --> BENEVOLE
+B --> CREATION_ACTIVITE
+B --> INVITE
+B --> GESTION_DEMANDES
+
+A --> ANCIEN
+A --> SUPPRESSION
+A --> ADMINISTRATION
+@enduml
+```
+
 ## Documents de conception
 
 Les documents détaillés sont regroupés dans le dossier `conception/`. Le README en est le point d'entrée.
+
+- [Diagrammes de Quentin](conception/diagrammes_Quentin.md)
