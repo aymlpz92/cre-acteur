@@ -1,8 +1,10 @@
 # Cré'Acteurs
 
-Cré'Acteurs est une application destinée à faciliter la vie de l'association : consulter et organiser ses activités, gérer les inscriptions et suivre les demandes de réservation. Le projet prévoit également la gestion des missions, des salles et du matériel, avec des droits adaptés au rôle de chaque personne.
+Cré'Acteurs est un projet fictif réalisé dans le cadre de la mise en pratique de la méthode Scrum, à partir d’un contexte associatif réaliste.
 
-La première version vise principalement la consultation des activités, l'inscription des participants et la demande de réservation d'une salle.
+L’application imaginée vise à faciliter la gestion des activités d’une association, des inscriptions et des demandes de réservation. Elle prévoit également la gestion des missions, des salles et du matériel, avec des fonctionnalités adaptées aux différents rôles.
+
+La première version se concentrera sur la consultation des activités, l’inscription des participants et les demandes de réservation de salles.
 
 ## Périmètre du projet
 
