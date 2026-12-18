@@ -23,6 +23,39 @@ Les principales fonctionnalités prévues sont :
 - **Bénévole** : participe à l'organisation, crée des activités et gère les missions selon ses droits.
 - **Ancien** : dispose de droits d'administration supplémentaires, notamment pour valider les demandes et gérer les espaces et le matériel.
 
+## Organisation du projet
+
+### Choix de la méthode Scrum
+
+Nous avons privilégié la méthode Scrum afin de structurer notre projet autour de cycles de développement courts et itératifs. Cette organisation nous permet de définir des objectifs clairs pour chaque Sprint, de prioriser les fonctionnalités et de suivre régulièrement notre progression. Les différents événements Scrum favorisent également la communication, la collaboration et l'amélioration continue. Bien que Kanban soit une alternative intéressante pour gérer un flux de tâches continu, Scrum nous semble plus adapté à notre projet, car il offre un cadre permettant de planifier, développer et évaluer progressivement les fonctionnalités en ayant des livrables de manière régulière.
+
+### Semaine type
+
+Voici une semaine type que nous souhaitons mettre en place pour ce projet :
+
+![semaine-type.svg](conception/asset/semaine-type.svg)
+
+### Responsabilités des membres de l'équipe
+
+- **Développeur** : Responsable de la réalisation technique du projet. Il participe à la planification des Sprints, développe les fonctionnalités, effectue les tests et veille à la qualité du code. Il collabore avec les autres membres de l'équipe pour atteindre les objectifs du Sprint.
+
+- **Product Owner** : Responsable de la vision du produit et de la maximisation de sa valeur. Il recueille les besoins des utilisateurs, définit et priorise les fonctionnalités dans le Product Backlog et s'assure que le produit répond aux attentes des parties prenantes.
+
+- **Scrum Master** : Responsable de la bonne compréhension et de l'application du cadre Scrum. Il facilite les événements Scrum, aide l'équipe à résoudre les obstacles rencontrés et favorise la communication ainsi que l'amélioration continue. Il veille à ce que l'équipe puisse travailler efficacement sans être son supérieur hiérarchique.
+
+#### Distribution des responsabilités
+
+Au cours des trois Sprints, les responsabilités de Product Owner et de Scrum Master seront redistribuées entre les membres de l'équipe afin que chacun puisse expérimenter ces différentes fonctions et mieux comprendre leur importance dans le déroulement du projet.
+
+### Objectif du premier sprint
+
+L'objectif du premier sprint est de développer les fonctionnalités prioritaires afin d'avoir une première version présentable au client. Ainsi, nous avons prévu de développer :
+
+- une première version de la consultation des activités
+- une première version de la consultation des détails d'une activité
+- une première version de l'inscription à une activité
+- une première version de la réservation d'espace
+
 ## Diagramme de cas d'utilisation
 
 ```plantuml
@@ -130,12 +163,14 @@ ADMIN --> BDD
 
 Les documents détaillés sont regroupés dans le dossier `conception/`. Le README en est le point d'entrée.
 
+- [Compte rendu de l'entretien client](conception/Compte_rendu_de_l'entretien_Client.md)
+- [Diagrammes d'Aymeric](conception/diagrammes_Aymeric.md)
 - [Diagrammes de Quentin](conception/diagrammes_Quentin.md)
+- [Diagrammes de Théo](conception/diagrammes_Théo.md)
 
 
 ## Diagramme d'architecture
 
-![img.png](img.png)
 ```plantuml
 @startuml
 left to right direction
@@ -175,4 +210,4 @@ ADMIN --> BDD
 
 @enduml
 ```
-
+![Diagramme d'architecture.png](conception/asset/Diagramme%20d%27architecture.png)
